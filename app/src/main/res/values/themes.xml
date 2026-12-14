@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HarbiTV" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#F5B82E</item>
+        <item name="colorPrimaryDark">#0B0F1A</item>
+        <item name="colorAccent">#F5B82E</item>
+        <item name="android:windowBackground">#0B0F1A</item>
+    </style>
+</resources>

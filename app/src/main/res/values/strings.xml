@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Harbi TV</string>
+    <string name="latest_movies">أفلام حديثة</string>
+    <string name="latest_series">مسلسلات حديثة</string>
+    <string name="latest_anime">الأنمي الحديث</string>
+    <string name="show_all">عرض الكل</string>
+    <string name="phone_pairing">ربط الهاتف</string>
+    <string name="sort_newest_first">الترتيب: الأحدث إلى الأقدم</string>
+</resources>
